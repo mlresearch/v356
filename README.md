@@ -17,9 +17,9 @@ For details of what is required to submit a proceedings please check https://pro
 Published as Volume 356 by the Proceedings of Machine Learning Research on 04 December 2026.
 
 Volume Edited by:
-  * Yu Fan
-  * Julian Nyarko
   * Yang Tian
+  * Julian Nyarko
+  * Yu Fan
   * Elliott Ash
   * Benjamin Chen
   * Fabio J. Fehr
