@@ -13,15 +13,15 @@ issn: 2640-3498
 id: AI4Law-2026
 month: 0
 cycles: false
-bibtex_editor: Fan, Yu and Nyarko, Julian and Tian, Yang and Ash, Elliott and Chen,
+bibtex_editor: Tian, Yang and Nyarko, Julian and Fan, Yu and Ash, Elliott and Chen,
   Benjamin and Fehr, Fabio J. and Feng, Yansong and Tam\`{o}-Larrieux, Aurelia
 editor:
-- given: Yu
-  family: Fan
-- given: Julian
-  family: Nyarko
 - given: Yang
   family: Tian
+- given: Julian
+  family: Nyarko
+- given: Yu
+  family: Fan
 - given: Elliott
   family: Ash
 - given: Benjamin
@@ -40,9 +40,9 @@ description: |
   Published as Volume 356 by the Proceedings of Machine Learning Research on 04 December 2026.
 
   Volume Edited by:
-    Yu Fan
-    Julian Nyarko
     Yang Tian
+    Julian Nyarko
+    Yu Fan
     Elliott Ash
     Benjamin Chen
     Fabio J. Fehr
